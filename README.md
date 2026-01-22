@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Madhur Kaushik 👋</h1>
 
 <h3 align="center">
-Software Engineer | DSA | Full-Stack Developer
+Software Engineer | DSA | Full-Stack Developer | cloud
 </h3>
 
 <p align="center">
@@ -27,24 +27,37 @@ I build scalable systems, love problem-solving, and enjoy turning ideas into cle
 ## 🛠️ Tech Stack & Skills
 
 ### 👨‍💻 Programming
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-### 🌐 Frontend
-![React](https://img.shields.io/badge/react-%23202322.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### ⚙️ Backend & Database
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### ☁️ Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### 📚 Core CS
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-black?style=for-the-badge&logo=target&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 ---
+
+### 🌐 Frontend
+![React](https://img.shields.io/badge/React-%23202322.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+---
+
+### ⚙️ Backend & Databases
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/NoSQL_MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000000.svg?style=for-the-badge&logo=database&logoColor=white)
+
+---
+
+### ☁️ DevOps & Cloud
+![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+---
+
+### 📚 Core Computer Science
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-black?style=for-the-badge&logo=target&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-4B0082.svg?style=for-the-badge&logo=databricks&logoColor=white)
+![OS](https://img.shields.io/badge/Operating_Systems-2F4F4F.svg?style=for-the-badge&logo=linux&logoColor=white)
+![CN](https://img.shields.io/badge/Computer_Networks-00599C.svg?style=for-the-badge&logo=cloudflare&logoColor=white)
+
 
 
 
