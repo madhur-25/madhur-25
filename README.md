@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a748ae94-18c2-440f-baec-b590eaa2099c" width="400"/>
+  <img />
 </p>
 
 <h1 align="center">Hi, I'm Madhur Kaushik 👋</h1>
@@ -14,7 +14,7 @@ I build scalable systems, love problem-solving, and enjoy turning ideas into cle
 
 ---
 
-## 👀 About Me
+##  About Me
 
 - 🎯 Final-year Computer Engineering student  
 - 🧠 Strong focus on **Data Structures & Algorithms (C++)**
@@ -24,21 +24,21 @@ I build scalable systems, love problem-solving, and enjoy turning ideas into cle
 
 ---
 
-## 🛠️ Tech Stack & Skills
+##  Tech Stack & Skills
 
-### 👨‍💻 Programming
+###  Programming
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 ---
 
-### 🌐 Frontend
+###  Frontend
 ![React](https://img.shields.io/badge/React-%23202322.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ---
 
-### ⚙️ Backend & Databases
+###  Backend & Databases
 ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/NoSQL_MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -46,13 +46,13 @@ I build scalable systems, love problem-solving, and enjoy turning ideas into cle
 
 ---
 
-### ☁️ DevOps & Cloud
+### DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
-### 📚 Core Computer Science
+###  Core Computer Science
 ![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-black?style=for-the-badge&logo=target&logoColor=white)
 ![DBMS](https://img.shields.io/badge/DBMS-4B0082.svg?style=for-the-badge&logo=databricks&logoColor=white)
 ![OS](https://img.shields.io/badge/Operating_Systems-2F4F4F.svg?style=for-the-badge&logo=linux&logoColor=white)
@@ -61,7 +61,7 @@ I build scalable systems, love problem-solving, and enjoy turning ideas into cle
 
 
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="left">
 <a href="https://www.linkedin.com/in/kaushik-madhur/" target="_blank">
